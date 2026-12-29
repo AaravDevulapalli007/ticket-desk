@@ -1,0 +1,9 @@
+datasets
+transformers
+torch
+accelerate
+scikit-learn
+faiss-cpu
+numpy
+fastapi
+uvicorn

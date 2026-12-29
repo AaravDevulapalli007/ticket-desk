@@ -1,0 +1,18 @@
+.page { max-width: 680px; margin: 40px auto; padding: 0 16px; }
+h1 { margin-bottom: 4px; }
+.sub { color: #5b6773; margin-top: 0; }
+textarea { width: 100%; box-sizing: border-box; height: 100px; padding: 12px;
+  font-size: 16px; border: 1px solid #c8d0d8; border-radius: 8px; resize: vertical; }
+button { margin-top: 10px; padding: 10px 20px; font-size: 16px; border: 0;
+  border-radius: 8px; background: #2457d6; color: white; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: default; }
+.card { background: white; border-radius: 10px; padding: 18px; margin-top: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); }
+.badge { display: inline-block; padding: 4px 12px; border-radius: 999px;
+  font-weight: 600; background: #dff3e4; color: #1c6b34; }
+.badge.human { background: #fde7d9; color: #a2461a; }
+.bar { height: 8px; background: #e3e8ee; border-radius: 4px; margin: 6px 0 14px; }
+.bar div { height: 100%; background: #2457d6; border-radius: 4px; }
+.similar { padding: 8px 0; border-top: 1px solid #eef1f4; }
+.similar small { color: #5b6773; }
+.error { color: #b3261e; margin-top: 12px; }
